@@ -1,0 +1,115 @@
+1) Faça um programa que receba três notas de um aluno, calcule e mostre a média aritmética e a
+mensagem constante na tabela a seguir. Aos alunos que ficaram para exame, calcule e mostre a nota
+que deverão tirar para serem aprovados, considerando que a média exigida é 6,0.
+
+ALGORITMO
+DECLARE N1, N2, N3, MEIDA, EXAME NUMERICO
+ESCREVA "INSIRA AS NOTAS"
+LEIA N1, N2, N3
+MEDIA<- (N1+N2+N3)/3.0
+SE MEDIA>=0 E MEDIA<3
+ENTAO INICIO
+ESCREVA "REPROVADO"
+FIM
+SENAO SE MEDIA>=3 E MEDIA<7
+ENTAO INICIO
+ESCREVA "EXAME"
+EXAME<-12-MEDIA
+ESCREVA "NOTA PARA EXAME",EXAME
+FIM
+SENAO INICIO
+ESCREVA "APROVADO"
+FIM
+FIM_ALGORITMO
+
+2)Faça um programa que receba dois números e mostre o maior.
+
+ALGORITMO
+DECLARE N1, N2
+ESCREVA "INSIRA OS NUMEROS"
+LEIA N1, N2
+SE N1>N2
+ENTAO INICIO
+ESCREVA "MAIOR",N1
+FIM
+SENAO
+INICIO
+ESCREVA "MAIOR", N2
+FIM
+FIM_ALGORITMO
+
+3) Faça um programa que receba três números e mostre-os em ordem crescente. Suponha que o
+usuário digitará três números diferentes.
+
+ALGORITMO
+DECLARE N1,N2,N3 NUMERICO
+ESCREVA "INSIRA OS VALORES"
+LEIA N1,N2,N3
+SE N1<N2 E N1<3
+ENTAO INICIO
+         SE N2<3
+         ENTAO INICIO
+         ESCREVA N1,N2,N3
+         FIM
+         SENAO INICIO
+         ESCREVA N1,N3,N2
+         FIM
+FIM
+SENAO SE N2<N1 E N2<N3
+        SE N1<N3
+        ENTAO INICIO
+        ESCREVA N2,N3,N1
+        FIM
+FIM
+SENAO INICIO
+        SE N1<N2
+        ENTAO INICIO
+        ESCREVA N3,N1,N2
+        FIM
+        SENAOP INICIO
+        ESCREVA N3,N2,N1
+        FIM
+FIM
+FIM_AlGORITMO
+
+
+4) Faça um programa que receba um número inteiro e verifique se é par ou ímpar
+
+ALGORITMO
+DECLARE NUMERO, RESTO NUMERICO
+ESCREVA "DIGITE UM NUMERO INTERIO"
+RESTO <- NUMERO MOD 2
+SE RESTO = 0
+ENTAO ESCREVA "NUMERO PAR"
+SENAO ESCREVA "NUMERO IMPAR"
+FIM
+FIM_ALGORITMO
+
+5 Faça um programa que mostre o menu de opções a seguir, receba a opção do usuário e os dados
+necessários para executar cada operação.
+A) Somar dois números.
+
+ALGORITMO
+DECLARE N1,N2,S,R,OP
+ESCREVA "MENU 1-SOMAR OS NUMEROS"
+ESCREVA "MENU 2-. Raiz quadrada de um número"
+LEIA OP
+SE OP =1
+ENTAO INICIO
+ESCREVA "INSIRA OS VALORES"
+N1("INSIRA O PRIMEIRO NUMERO")
+N2("INSIRA O SEGUNDO NUMERO")
+SOMA N1+N2
+ESCREVA A SOMA E,S
+FIM
+M=2
+LEIA R
+SE R =1
+SENAO INICIO
+ESCREVA "INSIRA OS VALORES"
+N1 (INSIRA O PRIMEIRO NUMERO)
+N2 (INSIRA O SEGUNDO NUMERO)
+RAIZ QUADRADA N1+N2
+ESCREVA A RAIZ QUADRADA E,R
+FIM
+FIM_ALGORITMO
